@@ -10,3 +10,7 @@
 .review-carousel .carousel-control-prev,.review-carousel .carousel-control-next{width:3rem;opacity:1;top:3rem;bottom:3.5rem}
 .review-carousel .carousel-control-prev-icon,.review-carousel .carousel-control-next-icon{filter:invert(1);background-color:rgba(35,35,35,.08);border-radius:50%;width:2.5rem;height:2.5rem;background-size:45%}
 @media (max-width:575.98px){.review-card{margin:0 1.75rem;padding:2rem 1.25rem 1.5rem}}
+
+/* Keep hero pictures from pushing the real content below the fold */
+.hero-cap{height:clamp(200px,34vh,340px)!important;object-fit:cover;object-position:center 60%}
+.hero-band{height:clamp(200px,34vh,340px)}
