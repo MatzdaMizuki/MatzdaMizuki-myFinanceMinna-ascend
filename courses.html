@@ -25,6 +25,7 @@
 <meta name="theme-color" content="#ffffff">
         <!-- Theme Stylesheets -->
             <link href="assets/css/theme.min.css" rel="stylesheet">
+            <link href="assets/css/minna.css" rel="stylesheet">
              <!--for icons from bootstrap-->
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"> 
 
@@ -208,52 +209,62 @@
     </section>
 
 
-<section id="feedback" class="py-6 py-lg-7">
-    <div class="container">
-        <div class="row">
-            <div class="col">
-                <div class="row justify-content-center">
-                    <div class="col-12 text-center">
-                        <h2>What my clients say....</h2>
-                    </div>
-                    
-                    <div class="col-lg-10">
-                        <div class="row g-0">
-                            <div class="col-lg-7 pe-lg-6 position-relative z-index-1" data-aos="fade-up">
-                                <div class="card shadow mb-5">
-                                    <div class="card-body p-4 p-md-5 px-lg-7 py-lg-6">
-                                        <blockquote class="blockquote mb-0">
-                                            <h3 class="h4 text-body">I now feel empowered and in control of my life. And I can achieve my dreams with confidence and security.</h3>
-                                            <p class="fs-6 text-gray fst-italic">Building my financial well-being with Minna has been an incredible journey. The programme takes you step by step through the ‘why’, the ‘what’ and the ‘how’ from a financial perspective and, importantly, also from a human perspective.<br><br>
-                                                Minna is a great listener and patiently guided me and answered all my questions but also helped me address so many fears I had: fear of looking into my finances, fear of projecting myself, fear of investing…<br><br>
-                                                I’m forever grateful for this, Minna.
-                                            </p>
-                                            <footer class="blockquote-footer fs-6 text-end text-gray fw-bold">Yasmine, Luxembourg</footer>
-                                            
-                                        </blockquote>
-                                    </div>
-                                </div>
-                                <!--<a href="javascript: void(0);" class="fs-6 fw-bold d-flex-inline d-none d-lg-block">Read all reviews<svg class="ms-2" width="14" height="14" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><title>arrow-button-right-1</title><path d="M13.584,12a2.643,2.643,0,0,1-.775,1.875L3.268,23.416a1.768,1.768,0,0,1-2.5-2.5l8.739-8.739a.25.25,0,0,0,0-.354L.768,3.084a1.768,1.768,0,0,1,2.5-2.5l9.541,9.541A2.643,2.643,0,0,1,13.584,12Z"></path><path d="M23.75,12a2.643,2.643,0,0,1-.775,1.875l-9.541,9.541a1.768,1.768,0,0,1-2.5-2.5l8.739-8.739a.25.25,0,0,0,0-.354L10.934,3.084a1.768,1.768,0,0,1,2.5-2.5l9.541,9.541A2.643,2.643,0,0,1,23.75,12Z"></path></svg></a> -->
-                            </div>
-                            <div class="col-lg-6 ms-lg-n8 mt-lg-6" data-aos="fade-up" data-aos-delay="50">
-                                <div class="card bg-light shadow">
-                                    <div class="card-body p-4 p-md-5 px-lg-7 py-lg-6">
-                                        <blockquote class="blockquote mb-0">
-                                            <h3 class="h4 text-body">I now feel ready to be strategic and to invest in my future and that of my kids.</h3>
-                                            <p class="fs-6 text-gray fst-italic">The Build Your Financial Wellbeing program has been a total wake up call for me. I have been living my life totally blind about money and lacking intentionality.<br><br>I was lucky not to have to worry about it since I started working over 20 years ago, as I made good money and was in the comfortable position not to count every penny. But years went by, and I did not save any of that income coming from my hard work. As I look at what I could have accomplished or acquired in these last 20 years to bring me and my family safety, I feel terrible.<br><br>Minna’s training has given me the awareness needed to look at my earnings differently and has helped me understand how to be intentional about it.<br/>The class is rich in information, clear, compelling and Minna is absolutely wonderful. Approachable, discrete, available, and highly competent. I can only recommend all women who want to feel free to go after their craziest dreams to take this class!
-                                            </p>
-                                            <footer class="blockquote-footer fs-6 text-end text-gray fw-bold">Vanessa D., Luxembourg</footer>
-                                        </blockquote>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+    <!-- Client reviews: carousel carried over from the submitted version -->
+    <section class="py-6 py-lg-7" id="feedback">
+        <div class="container">
+            <h2 class="text-center mb-5">What my clients say</h2>
+            <div id="reviewCarousel" class="carousel slide review-carousel mx-auto" data-bs-ride="false" aria-label="Client reviews">
+                <div class="carousel-indicators">
+                <button type="button" data-bs-target="#reviewCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Review 1"></button>
+                <button type="button" data-bs-target="#reviewCarousel" data-bs-slide-to="1" aria-label="Review 2"></button>
+                <button type="button" data-bs-target="#reviewCarousel" data-bs-slide-to="2" aria-label="Review 3"></button>
                 </div>
+                <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <figure class="review-card text-center mb-0">
+                        <img src="assets/images/testimonials/vanessa.jpeg" alt="Vanessa D." class="review-photo" width="88" height="88">
+                        <blockquote class="mb-3 text-start">
+<p class="fs-5 fst-italic mb-3">"The Build Your Financial Wellbeing program has been a total wake up call for me. I have been living my life totally blind about money and lacking intentionality. I was lucky not to have to worry about it since I started working over 20 years ago, as I made good money and was in the comfortable position not to count every penny. But years went by, and I did not save any of that income coming from my hard work. As I look at what I could have accomplished or acquired in these last 20 years to bring me and my family safety, I feel terrible.</p>
+<p class="fs-5 fst-italic mb-3">Minna’s training has given me the awareness needed to look at my earnings differently and has helped me understand how to be intentional about it. I now feel ready to be strategic and to invest in my future and that of my kids. The class is rich in information, clear, compelling and Minna is absolutely wonderful. Approachable, discrete, available and highly competent. I can only recommend all women who want to feel free to go after their craziest dreams to take this class!"</p>
+                        </blockquote>
+                        <figcaption class="fw-bold text-uppercase small review-name">Vanessa D., Luxembourg</figcaption>
+                    </figure>
+                </div>
+                <div class="carousel-item">
+                    <figure class="review-card text-center mb-0">
+                        <img src="assets/images/testimonials/yasmine.jpg" alt="Yasmine" class="review-photo" width="88" height="88">
+                        <blockquote class="mb-3 text-start">
+<p class="fs-5 fst-italic mb-3">"Building my financial well-being with Minna has been an incredible journey. The programme takes you step by step through the ‘why’, the ‘what’ and the ‘how’ from a financial perspective and, importantly, also from a human perspective.</p>
+<p class="fs-5 fst-italic mb-3">Minna is a great listener and patiently guided me and answered all my questions but also helped me address so many fears I had: fear of looking into my finances, fear or projecting myself, fear of investing…</p>
+<p class="fs-5 fst-italic mb-3">I now feel in empowered and in control of my life. And I can achieve my dreams with confidence and security. I’m forever grateful for this Minna."</p>
+                        </blockquote>
+                        <figcaption class="fw-bold text-uppercase small review-name">Yasmine, Luxembourg</figcaption>
+                    </figure>
+                </div>
+                <div class="carousel-item">
+                    <figure class="review-card text-center mb-0">
+                        <img src="assets/images/testimonials/lavinia.jpeg" alt="Lavinia A." class="review-photo" width="88" height="88">
+                        <blockquote class="mb-3 text-start">
+<p class="fs-5 fst-italic mb-3">"The journey with Minna can be a real personal revolution. Becoming aware of one's all-round financial situation and the hidden potential in good management of our money passes through an inner investigation into our dreams and the concrete goals we want to reach, the lifestyle we realistically want to obtain and the exact moment in which we want to achieve these goals.</p>
+<p class="fs-5 fst-italic mb-3">It is the beginning of a path of independence and self-awareness that goes far beyond money. They are all essential traits of female empowerment that today's women are increasingly seeking and that Minna helps to realize by providing essential tools. By encouraging communication within the family, in order to be able to identify a common vision, objectives and investment project that is suitable for the specific case, this course can be the means to strike up a conversation on topics that need to be addressed in a deep and long-term relationship.</p>
+<p class="fs-5 fst-italic mb-3">The planning related to investments also for children or for retirement purposes completes the picture of how broad and varied can be the range of options to analyze with the help of Minna.</p>
+<p class="fs-5 fst-italic mb-3">Her decennial competence shines through a clear and exhaustive communication and allows her course ample room for customization.                                 it feels good thanks to her and it feels good with her: her approach is professional and at the same time extremely helpful and understanding. Knowing her was a real gift!"</p>
+                        </blockquote>
+                        <figcaption class="fw-bold text-uppercase small review-name">Lavinia A., Architect, Luxembourg</figcaption>
+                    </figure>
+                </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#reviewCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous review</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#reviewCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next review</span>
+                </button>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
 <section class="py-6 mb-6 py-lg-7 mb-lg-7" id="success">
     <div class="container-fluid px-lg-0">
