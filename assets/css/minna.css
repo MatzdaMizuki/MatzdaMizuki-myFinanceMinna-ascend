@@ -1,0 +1,12 @@
+/* Additions on top of the Square theme: client reviews carousel */
+.review-carousel{max-width:860px;padding-bottom:3.5rem}
+.review-card{background:#fff;border-top:4px solid #da3458;border-radius:4px;box-shadow:0 .8rem 2rem rgba(35,35,35,.12);padding:2.25rem 2.5rem 2rem;margin:0 3rem}
+.review-photo{width:88px;height:88px;border-radius:50%;object-fit:cover;border:3px solid #da3458;margin:-3.5rem auto 1.25rem;display:block;background:#fff}
+.review-carousel .carousel-item{padding-top:3rem}
+.review-name{color:#da3458;letter-spacing:.06em}
+.review-carousel .carousel-indicators{bottom:0;margin-bottom:0}
+.review-carousel .carousel-indicators [data-bs-target]{width:12px;height:12px;border-radius:50%;border:0;background-color:#232323;opacity:.25}
+.review-carousel .carousel-indicators .active{background-color:#da3458;opacity:1}
+.review-carousel .carousel-control-prev,.review-carousel .carousel-control-next{width:3rem;opacity:1;top:3rem;bottom:3.5rem}
+.review-carousel .carousel-control-prev-icon,.review-carousel .carousel-control-next-icon{filter:invert(1);background-color:rgba(35,35,35,.08);border-radius:50%;width:2.5rem;height:2.5rem;background-size:45%}
+@media (max-width:575.98px){.review-card{margin:0 1.75rem;padding:2rem 1.25rem 1.5rem}}

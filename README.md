@@ -10,7 +10,7 @@ Author: **Mizuki Matsuda**
 | Version | What it is | Link |
 |---|---|---|
 | **Submitted to UoL** | The original Bootstrap 5 build, delivered to the client | [Live site](https://dazzling-toffee-15a86a.netlify.app/) · [Project report](https://dazzling-toffee-15a86a.netlify.app/report) · [Code](https://github.com/MatzdaMizuki/myFinanceMinna) |
-| **Enhanced (this repo)** | The same content rebuilt on a purchased design theme, with a pink and black identity and a cleaner logo | [Live demo](https://matzdamizuki.github.io/MatzdaMizuki-myFinanceMinna-ascend/) |
+| **Enhanced (this repo)** | The same content rebuilt on a purchased design theme, with a pink and black identity and a refreshed logo. It keeps the client review carousel, the in-page Calendly booking and the two Instagram videos from the submitted version | [Live demo](https://matzdamizuki.github.io/MatzdaMizuki-myFinanceMinna-ascend/) |
 | **Live version by a designer** | The client later worked with a professional designer, and this is the polished site she runs today | [minnaschmidt.com](https://minnaschmidt.com/) |
 
 Seeing the three side by side is the point of the project: a student build that grew into a real business site.
@@ -65,7 +65,7 @@ User testing and client feedback pointed to the following. The enhanced version 
 
 | Feedback | Status |
 |---|---|
-| **Branding:** a clearer identity, ideally a slogan, a dedicated domain and matching email addresses | The enhanced version has a cleaner logo mark and wordmark. The domain and email are now covered by [minnaschmidt.com](https://minnaschmidt.com/). |
+| **Branding:** a clearer identity, ideally a slogan, a dedicated domain and matching email addresses | The enhanced version has a refined line-style logo mark and wordmark. The domain and email are now covered by [minnaschmidt.com](https://minnaschmidt.com/). |
 | **Design appeal:** use a professional template and more imagery | The enhanced version is built on a purchased Bootstrap theme, in pink (`#da3458`) and black (`#232323`). |
 | **Usability:** feature the free intro chat at the top, and keep the navigation visible | The "Book free intro chat" button is in the courses hero. Persistent navigation is still open. |
 | **Structure:** learn from established coaching sites | Used during the original competitor analysis. |
